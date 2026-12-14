@@ -1,0 +1,10 @@
+{
+  "name": "基本情報 科目B 毎日の学習",
+  "short_name": "科目B対策",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0b7285",
+  "background_color": "#0b7285",
+  "lang": "ja"
+}
